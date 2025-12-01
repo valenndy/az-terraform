@@ -1,0 +1,3 @@
+prefix            = "myproj"
+location          = "eastus"
+functions_runtime = "node"
